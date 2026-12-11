@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blockaderiver.github.io/unknown-caller-mod-menu/sitemap.xml
